@@ -1,0 +1,10 @@
+Trial Summary: The user described a unknown.
+
+Segment breakdown:
+ - Segment 1: A preparation raise one-handed (right) gesture (N/A) using a 'claw' pose, palm facing [fwd-up].
+ - Segment 2: A dynamic one-handed (right) gesture (surface shaping) using a 'c-shape' pose, palm facing [fwd-up].
+ - Segment 3: A dynamic one-handed (right) gesture (boundary framing) using a 'c-shape' pose, palm facing [fwd-up-out].
+ - Segment 4: A dynamic one-handed (right) gesture (contour tracing) using a 'c-shape' pose, palm facing [fwd-up-out].
+ - Segment 5: A retraction drop one-handed (right) gesture (N/A) using a 'c-shape' pose, palm facing [fwd-up-out].
+
+Overall Summary: The user described the unknown using right hand, employing strategies like surface shaping, boundary framing, contour tracing.

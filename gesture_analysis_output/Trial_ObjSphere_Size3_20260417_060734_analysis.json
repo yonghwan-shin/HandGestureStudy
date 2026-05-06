@@ -1,0 +1,50 @@
+{
+    "file_name": "Trial_ObjSphere_Size3_20260417_060734.json",
+    "target_object": "sphere",
+    "segments": [
+        {
+            "file_name": "Trial_ObjSphere_Size3_20260417_060734.json",
+            "target_object": "sphere",
+            "segment_index": 1,
+            "movement_phase": "dynamic",
+            "strategy": "surface_shaping",
+            "time_start_sec": 0.014,
+            "time_end_sec": 2.531,
+            "duration_sec": 2.517,
+            "handedness": "both",
+            "symmetry": "asymmetric",
+            "segment_pose": "claw",
+            "left_pose": "claw",
+            "right_pose": "claw",
+            "palm_orientation": "L:fwd / R:fwd",
+            "body_scale_label": "wide-two-hand",
+            "two_hand_distance_cm": 40.4,
+            "trajectory": "circular-depth-plane",
+            "dominant_axis": "depth",
+            "pattern": "cyclic (3 cycles)",
+            "linearity": 0.119
+        },
+        {
+            "file_name": "Trial_ObjSphere_Size3_20260417_060734.json",
+            "target_object": "sphere",
+            "segment_index": 2,
+            "movement_phase": "dynamic",
+            "strategy": "surface_shaping",
+            "time_start_sec": 2.531,
+            "time_end_sec": 4.992,
+            "duration_sec": 2.461,
+            "handedness": "both",
+            "symmetry": "asymmetric",
+            "segment_pose": "c-shape",
+            "left_pose": "c-shape",
+            "right_pose": "c-shape",
+            "palm_orientation": "L:fwd-up / R:fwd",
+            "body_scale_label": "medium-two-hand",
+            "two_hand_distance_cm": 35.2,
+            "trajectory": "circular-horizontal-plane",
+            "dominant_axis": "horizontal",
+            "pattern": "cyclic (2 cycles)",
+            "linearity": 0.104
+        }
+    ]
+}

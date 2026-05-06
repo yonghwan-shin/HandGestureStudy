@@ -1,0 +1,7 @@
+Trial Summary: The user described a cylinderparent.
+
+Segment breakdown:
+ - Segment 1: A dynamic bimanual gesture (boundary framing) using a 'c-shape' pose, palms facing [L:fwd-in / R:fwd-up-in], with hands held at hand width distance.
+ - Segment 2: A dynamic bimanual gesture (surface shaping) using a 'c-shape' pose, palms facing [L:fwd-in / R:fwd-up-in], with hands held at hand width distance.
+
+Overall Summary: The user described the cylinderparent using both hands, employing strategies like surface shaping, boundary framing.

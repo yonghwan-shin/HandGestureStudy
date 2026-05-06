@@ -1,0 +1,10 @@
+Trial Summary: The user described a cuboidparent.
+
+Segment breakdown:
+ - Segment 1: A dynamic bimanual gesture (contour tracing) using a 'neutral' pose, palms facing [L:fwd-up / R:fwd], with hands held at hand width distance.
+ - Segment 2: A dynamic bimanual gesture (contour tracing) using a 'neutral' pose, palms facing [L:fwd / R:fwd], with hands held at medium two hand distance.
+ - Segment 3: A dynamic bimanual gesture (surface shaping) using a 'c-shape' pose, palms facing [L:fwd / R:fwd], with hands held at medium two hand distance.
+ - Segment 4: A dynamic bimanual gesture (surface shaping) using a 'c-shape' pose, palms facing [L:fwd-in / R:fwd-in], with hands held at medium two hand distance.
+ - Segment 5: A dynamic bimanual gesture (surface shaping) using a 'c-shape' pose, palms facing [L:fwd-up-in / R:fwd-down], with hands held at wide two hand distance.
+
+Overall Summary: The user described the cuboidparent using both hands, employing strategies like surface shaping, contour tracing.

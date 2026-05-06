@@ -1,0 +1,10 @@
+Trial Summary: The user described a cube.
+
+Segment breakdown:
+ - Segment 1: A dynamic bimanual gesture (contour tracing) using a 'claw' pose, palms facing [L:fwd-up / R:fwd-up-out], with hands held at wide two hand distance.
+ - Segment 2: A dynamic bimanual gesture (surface shaping) using a 'claw' pose, palms facing [L:fwd-up / R:fwd-up], with hands held at very wide two hand distance.
+ - Segment 3: A dynamic bimanual gesture (surface shaping) using a 'c-shape' pose, palms facing [L:fwd-up / R:fwd-up], with hands held at wide two hand distance.
+ - Segment 4: A dynamic bimanual gesture (surface shaping) using a 'c-shape' pose, palms facing [L:fwd-up-out / R:fwd], with hands held at very wide two hand distance.
+ - Segment 5: A static hold bimanual gesture (boundary framing) using a 'c-shape' pose, palms facing [L:fwd-out / R:fwd], with hands held at very wide two hand distance.
+
+Overall Summary: The user described the cube using both hands, employing strategies like surface shaping, contour tracing, boundary framing.

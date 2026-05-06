@@ -1,0 +1,9 @@
+Trial Summary: The user described a unknown.
+
+Segment breakdown:
+ - Segment 1: A preparation raise one-handed (right) gesture (N/A) using a 'c-shape' pose, palm facing [fwd-up].
+ - Segment 2: A static hold one-handed (right) gesture (boundary framing) using a 'c-shape' pose, palm facing [fwd-up-in].
+ - Segment 3: A dynamic one-handed (right) gesture (boundary framing) using a 'c-shape' pose, palm facing [fwd-up-in].
+ - Segment 4: A static hold one-handed (right) gesture (boundary framing) using a 'c-shape' pose, palm facing [fwd-up-in].
+
+Overall Summary: The user described the unknown using right hand, employing strategies like boundary framing.

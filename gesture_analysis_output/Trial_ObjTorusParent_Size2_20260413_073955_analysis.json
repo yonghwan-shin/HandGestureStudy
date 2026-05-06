@@ -1,0 +1,50 @@
+{
+    "file_name": "Trial_ObjTorusParent_Size2_20260413_073955.json",
+    "target_object": "torusparent",
+    "segments": [
+        {
+            "file_name": "Trial_ObjTorusParent_Size2_20260413_073955.json",
+            "target_object": "torusparent",
+            "segment_index": 1,
+            "movement_phase": "preparation_raise",
+            "strategy": "N/A",
+            "time_start_sec": 0.0,
+            "time_end_sec": 1.905,
+            "duration_sec": 1.905,
+            "handedness": "both",
+            "symmetry": "symmetric",
+            "segment_pose": "c-shape",
+            "left_pose": "c-shape",
+            "right_pose": "c-shape",
+            "palm_orientation": "L:fwd / R:fwd-out",
+            "body_scale_label": "medium-two-hand",
+            "two_hand_distance_cm": 37.9,
+            "trajectory": "complex",
+            "dominant_axis": "vertical",
+            "pattern": "directional",
+            "linearity": 0.2
+        },
+        {
+            "file_name": "Trial_ObjTorusParent_Size2_20260413_073955.json",
+            "target_object": "torusparent",
+            "segment_index": 2,
+            "movement_phase": "dynamic",
+            "strategy": "surface_shaping",
+            "time_start_sec": 1.905,
+            "time_end_sec": 4.988,
+            "duration_sec": 3.083,
+            "handedness": "both",
+            "symmetry": "asymmetric",
+            "segment_pose": "c-shape",
+            "left_pose": "c-shape",
+            "right_pose": "claw",
+            "palm_orientation": "L:down / R:fwd",
+            "body_scale_label": "very-wide-two-hand",
+            "two_hand_distance_cm": 72.1,
+            "trajectory": "circular-horizontal-plane",
+            "dominant_axis": "horizontal",
+            "pattern": "cyclic (2 cycles)",
+            "linearity": 0.187
+        }
+    ]
+}

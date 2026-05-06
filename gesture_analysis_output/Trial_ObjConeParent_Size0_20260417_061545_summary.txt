@@ -1,0 +1,8 @@
+Trial Summary: The user described a coneparent.
+
+Segment breakdown:
+ - Segment 1: A dynamic one-handed (right) gesture (surface shaping) using a 'claw' pose, palm facing [fwd-down-in].
+ - Segment 2: A dynamic one-handed (right) gesture (boundary framing) using a 'claw' pose, palm facing [fwd-down].
+ - Segment 3: A dynamic one-handed (right) gesture (surface shaping) using a 'c-shape' pose, palm facing [fwd-down].
+
+Overall Summary: The user described the coneparent using right hand, employing strategies like surface shaping, boundary framing.

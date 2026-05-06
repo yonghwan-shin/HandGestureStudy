@@ -1,0 +1,28 @@
+{
+    "file_name": "Trial_Second_Obj_Cross_Move_T_20260413_074959.json",
+    "target_object": "unknown",
+    "segments": [
+        {
+            "file_name": "Trial_Second_Obj_Cross_Move_T_20260413_074959.json",
+            "target_object": "unknown",
+            "segment_index": 1,
+            "movement_phase": "static_hold",
+            "strategy": "boundary_framing",
+            "time_start_sec": 0.0,
+            "time_end_sec": 4.989,
+            "duration_sec": 4.989,
+            "handedness": "both",
+            "symmetry": "loosely-symmetric",
+            "segment_pose": "c-shape",
+            "left_pose": "c-shape",
+            "right_pose": "claw",
+            "palm_orientation": "L:up / R:in",
+            "body_scale_label": "hand-width",
+            "two_hand_distance_cm": 14.2,
+            "trajectory": "circular-depth-plane",
+            "dominant_axis": "depth",
+            "pattern": "directional",
+            "linearity": 0.111
+        }
+    ]
+}

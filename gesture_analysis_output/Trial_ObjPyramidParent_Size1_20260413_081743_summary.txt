@@ -1,0 +1,6 @@
+Trial Summary: The user described a pyramidparent.
+
+Segment breakdown:
+ - Segment 1: A static hold bimanual gesture (boundary framing) using a 'c-shape' pose, palms facing [L:fwd-in / R:fwd-up-in], with hands held at hand width distance.
+
+Overall Summary: The user described the pyramidparent using both hands, employing strategies like boundary framing.

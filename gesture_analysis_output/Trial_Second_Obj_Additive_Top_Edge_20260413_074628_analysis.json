@@ -1,0 +1,50 @@
+{
+    "file_name": "Trial_Second_Obj_Additive_Top_Edge_20260413_074628.json",
+    "target_object": "unknown",
+    "segments": [
+        {
+            "file_name": "Trial_Second_Obj_Additive_Top_Edge_20260413_074628.json",
+            "target_object": "unknown",
+            "segment_index": 1,
+            "movement_phase": "dynamic",
+            "strategy": "boundary_framing",
+            "time_start_sec": 0.0,
+            "time_end_sec": 0.85,
+            "duration_sec": 0.85,
+            "handedness": "both",
+            "symmetry": "asymmetric",
+            "segment_pose": "c-shape",
+            "left_pose": "c-shape",
+            "right_pose": "neutral",
+            "palm_orientation": "L:in / R:fwd",
+            "body_scale_label": "hand-width",
+            "two_hand_distance_cm": 11.6,
+            "trajectory": "arc/planar-vertical",
+            "dominant_axis": "vertical",
+            "pattern": "directional",
+            "linearity": 0.594
+        },
+        {
+            "file_name": "Trial_Second_Obj_Additive_Top_Edge_20260413_074628.json",
+            "target_object": "unknown",
+            "segment_index": 2,
+            "movement_phase": "static_hold",
+            "strategy": "boundary_framing",
+            "time_start_sec": 0.85,
+            "time_end_sec": 4.988,
+            "duration_sec": 4.138,
+            "handedness": "both",
+            "symmetry": "asymmetric",
+            "segment_pose": "claw",
+            "left_pose": "claw",
+            "right_pose": "c-shape",
+            "palm_orientation": "L:in / R:fwd",
+            "body_scale_label": "hand-width",
+            "two_hand_distance_cm": 12.1,
+            "trajectory": "arc/planar-horizontal",
+            "dominant_axis": "horizontal",
+            "pattern": "directional",
+            "linearity": 0.359
+        }
+    ]
+}

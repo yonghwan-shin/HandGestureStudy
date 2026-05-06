@@ -1,0 +1,50 @@
+{
+    "file_name": "Trial_Second_Obj_Additive_Top_Edge_20260413_081859.json",
+    "target_object": "unknown",
+    "segments": [
+        {
+            "file_name": "Trial_Second_Obj_Additive_Top_Edge_20260413_081859.json",
+            "target_object": "unknown",
+            "segment_index": 1,
+            "movement_phase": "dynamic",
+            "strategy": "surface_shaping",
+            "time_start_sec": 0.0,
+            "time_end_sec": 1.502,
+            "duration_sec": 1.502,
+            "handedness": "both",
+            "symmetry": "asymmetric",
+            "segment_pose": "c-shape",
+            "left_pose": "c-shape",
+            "right_pose": "c-shape",
+            "palm_orientation": "L:fwd-in / R:fwd",
+            "body_scale_label": "very-tight",
+            "two_hand_distance_cm": 7.6,
+            "trajectory": "complex",
+            "dominant_axis": "vertical",
+            "pattern": "directional",
+            "linearity": 0.309
+        },
+        {
+            "file_name": "Trial_Second_Obj_Additive_Top_Edge_20260413_081859.json",
+            "target_object": "unknown",
+            "segment_index": 2,
+            "movement_phase": "static_hold",
+            "strategy": "boundary_framing",
+            "time_start_sec": 1.502,
+            "time_end_sec": 4.988,
+            "duration_sec": 3.486,
+            "handedness": "both",
+            "symmetry": "asymmetric",
+            "segment_pose": "c-shape",
+            "left_pose": "c-shape",
+            "right_pose": "c-shape",
+            "palm_orientation": "L:fwd / R:fwd",
+            "body_scale_label": "very-tight",
+            "two_hand_distance_cm": 7.6,
+            "trajectory": "complex",
+            "dominant_axis": "horizontal",
+            "pattern": "directional",
+            "linearity": 0.259
+        }
+    ]
+}

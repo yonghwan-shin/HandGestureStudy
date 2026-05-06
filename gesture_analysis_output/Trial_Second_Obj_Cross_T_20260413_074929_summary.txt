@@ -1,0 +1,8 @@
+Trial Summary: The user described a unknown.
+
+Segment breakdown:
+ - Segment 1: A preparation raise bimanual gesture (N/A) using a 'c-shape' pose, palms facing [L:fwd-up / R:in], with hands held at hand width distance.
+ - Segment 2: A dynamic bimanual gesture (boundary framing) using a 'c-shape' pose, palms facing [L:up / R:in], with hands held at hand width distance.
+ - Segment 3: A static hold bimanual gesture (boundary framing) using a 'c-shape' pose, palms facing [L:up / R:in], with hands held at hand width distance.
+
+Overall Summary: The user described the unknown using both hands, employing strategies like boundary framing.

@@ -1,0 +1,7 @@
+Trial Summary: The user described a sphere.
+
+Segment breakdown:
+ - Segment 1: A dynamic one-handed (left) gesture (surface shaping) using a 'c-shape' pose, palm facing [up-in].
+ - Segment 2: A dynamic bimanual gesture (surface shaping) using a 'c-shape' pose, palms facing [L:fwd-in / R:fwd-out], with hands held at medium two hand distance.
+
+Overall Summary: The user described the sphere using both hands, employing strategies like surface shaping.

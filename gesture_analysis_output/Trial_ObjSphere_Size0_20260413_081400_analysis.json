@@ -1,0 +1,28 @@
+{
+    "file_name": "Trial_ObjSphere_Size0_20260413_081400.json",
+    "target_object": "sphere",
+    "segments": [
+        {
+            "file_name": "Trial_ObjSphere_Size0_20260413_081400.json",
+            "target_object": "sphere",
+            "segment_index": 1,
+            "movement_phase": "dynamic",
+            "strategy": "boundary_framing",
+            "time_start_sec": 0.028,
+            "time_end_sec": 0.627,
+            "duration_sec": 0.599,
+            "handedness": "both",
+            "symmetry": "symmetric",
+            "segment_pose": "neutral",
+            "left_pose": "neutral",
+            "right_pose": "neutral",
+            "palm_orientation": "L:fwd / R:fwd-up",
+            "body_scale_label": "hand-width",
+            "two_hand_distance_cm": 19.2,
+            "trajectory": "point/hold",
+            "dominant_axis": "vertical",
+            "pattern": "directional",
+            "linearity": 0.449
+        }
+    ]
+}

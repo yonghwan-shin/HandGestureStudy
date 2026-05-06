@@ -1,0 +1,7 @@
+Trial Summary: The user described a pyramidparent.
+
+Segment breakdown:
+ - Segment 1: A dynamic one-handed (right) gesture (boundary framing) using a 'neutral' pose, palm facing [fwd-in].
+ - Segment 2: A static hold one-handed (right) gesture (boundary framing) using a 'neutral' pose, palm facing [fwd-in].
+
+Overall Summary: The user described the pyramidparent using right hand, employing strategies like boundary framing.

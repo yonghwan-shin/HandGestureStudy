@@ -1,0 +1,7 @@
+Trial Summary: The user described a prismparent.
+
+Segment breakdown:
+ - Segment 1: A dynamic one-handed (left) gesture (surface shaping) using a 'ok-sign' pose, palm facing [fwd].
+ - Segment 2: A dynamic one-handed (left) gesture (surface shaping) using a 'ok-sign' pose, palm facing [fwd-up-in].
+
+Overall Summary: The user described the prismparent using left hand, employing strategies like surface shaping.

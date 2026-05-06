@@ -1,0 +1,8 @@
+Trial Summary: The user described a torusparent.
+
+Segment breakdown:
+ - Segment 1: A dynamic bimanual gesture (contour tracing) using a 'c-shape' pose, palms facing [L:fwd-up / R:fwd-up-out], with hands held at wide two hand distance.
+ - Segment 2: A dynamic bimanual gesture (contour tracing) using a 'c-shape' pose, palms facing [L:fwd / R:fwd-up-out], with hands held at very wide two hand distance.
+ - Segment 3: A dynamic bimanual gesture (surface shaping) using a 'c-shape' pose, palms facing [L:fwd-up-in / R:fwd-up-out], with hands held at wide two hand distance.
+
+Overall Summary: The user described the torusparent using both hands, employing strategies like surface shaping, contour tracing.

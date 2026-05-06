@@ -1,0 +1,7 @@
+Trial Summary: The user described a sphere.
+
+Segment breakdown:
+ - Segment 1: A preparation raise one-handed (right) gesture (N/A) using a 'c-shape' pose, palm facing [fwd-in].
+ - Segment 2: A retraction drop bimanual gesture (N/A) using a 'c-shape' pose, palms facing [L:fwd / R:fwd], with hands held at very wide two hand distance.
+
+Overall Summary: The user described the sphere using both hands.

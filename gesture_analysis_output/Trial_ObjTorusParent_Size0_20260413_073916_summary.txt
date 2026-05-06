@@ -1,0 +1,8 @@
+Trial Summary: The user described a torusparent.
+
+Segment breakdown:
+ - Segment 1: A preparation raise one-handed (left) gesture (N/A) using a 'ok-sign' pose, palm facing [fwd-up-in].
+ - Segment 2: A dynamic one-handed (left) gesture (boundary framing) using a 'ok-sign' pose, palm facing [up].
+ - Segment 3: A static hold one-handed (left) gesture (boundary framing) using a 'ok-sign' pose, palm facing [up].
+
+Overall Summary: The user described the torusparent using left hand, employing strategies like boundary framing.

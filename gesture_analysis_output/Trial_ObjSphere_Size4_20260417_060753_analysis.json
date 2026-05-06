@@ -1,0 +1,28 @@
+{
+    "file_name": "Trial_ObjSphere_Size4_20260417_060753.json",
+    "target_object": "sphere",
+    "segments": [
+        {
+            "file_name": "Trial_ObjSphere_Size4_20260417_060753.json",
+            "target_object": "sphere",
+            "segment_index": 1,
+            "movement_phase": "dynamic",
+            "strategy": "surface_shaping",
+            "time_start_sec": 0.0,
+            "time_end_sec": 4.989,
+            "duration_sec": 4.989,
+            "handedness": "both",
+            "symmetry": "asymmetric",
+            "segment_pose": "c-shape",
+            "left_pose": "c-shape",
+            "right_pose": "claw",
+            "palm_orientation": "L:fwd / R:fwd",
+            "body_scale_label": "very-wide-two-hand",
+            "two_hand_distance_cm": 68.1,
+            "trajectory": "circular-horizontal-plane",
+            "dominant_axis": "horizontal",
+            "pattern": "cyclic (3 cycles)",
+            "linearity": 0.06
+        }
+    ]
+}

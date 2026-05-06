@@ -1,0 +1,28 @@
+{
+    "file_name": "Trial_Second_Obj_Additive_Move_Edge_20260413_074705.json",
+    "target_object": "unknown",
+    "segments": [
+        {
+            "file_name": "Trial_Second_Obj_Additive_Move_Edge_20260413_074705.json",
+            "target_object": "unknown",
+            "segment_index": 1,
+            "movement_phase": "static_hold",
+            "strategy": "boundary_framing",
+            "time_start_sec": 0.0,
+            "time_end_sec": 4.988,
+            "duration_sec": 4.988,
+            "handedness": "both",
+            "symmetry": "loosely-symmetric",
+            "segment_pose": "c-shape",
+            "left_pose": "c-shape",
+            "right_pose": "neutral",
+            "palm_orientation": "L:fwd-in / R:fwd-in",
+            "body_scale_label": "hand-width",
+            "two_hand_distance_cm": 14.6,
+            "trajectory": "arc/planar-vertical",
+            "dominant_axis": "vertical",
+            "pattern": "directional",
+            "linearity": 0.31
+        }
+    ]
+}

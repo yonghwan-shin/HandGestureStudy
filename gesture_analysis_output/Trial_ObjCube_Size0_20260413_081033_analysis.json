@@ -1,0 +1,28 @@
+{
+    "file_name": "Trial_ObjCube_Size0_20260413_081033.json",
+    "target_object": "cube",
+    "segments": [
+        {
+            "file_name": "Trial_ObjCube_Size0_20260413_081033.json",
+            "target_object": "cube",
+            "segment_index": 1,
+            "movement_phase": "dynamic",
+            "strategy": "boundary_framing",
+            "time_start_sec": 3.919,
+            "time_end_sec": 4.46,
+            "duration_sec": 0.542,
+            "handedness": "both",
+            "symmetry": "loosely-symmetric",
+            "segment_pose": "claw",
+            "left_pose": "claw",
+            "right_pose": "claw",
+            "palm_orientation": "L:fwd-in / R:fwd-in",
+            "body_scale_label": "hand-width",
+            "two_hand_distance_cm": 14.5,
+            "trajectory": "point/hold",
+            "dominant_axis": "vertical",
+            "pattern": "directional",
+            "linearity": 0.564
+        }
+    ]
+}

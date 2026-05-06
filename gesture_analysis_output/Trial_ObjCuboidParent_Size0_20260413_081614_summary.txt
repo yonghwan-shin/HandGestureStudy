@@ -1,0 +1,8 @@
+Trial Summary: The user described a cuboidparent.
+
+Segment breakdown:
+ - Segment 1: A dynamic one-handed (left) gesture (boundary framing) using a 'ok-sign' pose, palm facing [fwd-in].
+ - Segment 2: A dynamic one-handed (left) gesture (surface shaping) using a 'ok-sign' pose, palm facing [fwd-in].
+ - Segment 3: A dynamic one-handed (left) gesture (surface shaping) using a 'ok-sign' pose, palm facing [fwd-in].
+
+Overall Summary: The user described the cuboidparent using left hand, employing strategies like surface shaping, boundary framing.

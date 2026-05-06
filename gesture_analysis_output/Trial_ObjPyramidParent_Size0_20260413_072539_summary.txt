@@ -1,0 +1,10 @@
+Trial Summary: The user described a pyramidparent.
+
+Segment breakdown:
+ - Segment 1: A dynamic bimanual gesture (contour tracing) using a 'c-shape' pose, palms facing [L:fwd-up-in / R:fwd-up-in], with hands held at hand width distance.
+ - Segment 2: A dynamic bimanual gesture (boundary framing) using a 'claw' pose, palms facing [L:up-in / R:fwd-up-in], with hands held at hand width distance.
+ - Segment 3: A dynamic bimanual gesture (boundary framing) using a 'c-shape' pose, palms facing [L:fwd-up-in / R:fwd-up-in], with hands held at hand width distance.
+ - Segment 4: A dynamic bimanual gesture (contour tracing) using a 'c-shape' pose, palms facing [L:fwd-in / R:fwd-in], with hands held at hand width distance.
+ - Segment 5: A static hold one-handed (right) gesture (boundary framing) using a 'claw' pose, palm facing [fwd-in].
+
+Overall Summary: The user described the pyramidparent using both hands, employing strategies like contour tracing, boundary framing.

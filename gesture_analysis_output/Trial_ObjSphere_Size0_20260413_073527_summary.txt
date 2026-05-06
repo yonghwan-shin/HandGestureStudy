@@ -1,0 +1,8 @@
+Trial Summary: The user described a sphere.
+
+Segment breakdown:
+ - Segment 1: A preparation raise one-handed (left) gesture (N/A) using a 'ok-sign' pose, palm facing [fwd-up-in].
+ - Segment 2: A dynamic one-handed (left) gesture (contour tracing) using a 'ok-sign' pose, palm facing [fwd-in].
+ - Segment 3: A static hold one-handed (left) gesture (boundary framing) using a 'ok-sign' pose, palm facing [in].
+
+Overall Summary: The user described the sphere using left hand, employing strategies like contour tracing, boundary framing.

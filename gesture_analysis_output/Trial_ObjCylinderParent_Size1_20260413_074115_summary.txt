@@ -1,0 +1,8 @@
+Trial Summary: The user described a cylinderparent.
+
+Segment breakdown:
+ - Segment 1: A static hold bimanual gesture (boundary framing) using a 'c-shape' pose, palms facing [L:in / R:fwd], with hands held at hand width distance.
+ - Segment 2: A dynamic bimanual gesture (boundary framing) using a 'c-shape' pose, palms facing [L:in / R:fwd], with hands held at hand width distance.
+ - Segment 3: A dynamic bimanual gesture (contour tracing) using a 'c-shape' pose, palms facing [L:in / R:fwd], with hands held at hand width distance.
+
+Overall Summary: The user described the cylinderparent using both hands, employing strategies like boundary framing, contour tracing.

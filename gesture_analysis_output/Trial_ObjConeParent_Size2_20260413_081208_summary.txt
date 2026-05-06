@@ -1,0 +1,7 @@
+Trial Summary: The user described a coneparent.
+
+Segment breakdown:
+ - Segment 1: A dynamic bimanual gesture (boundary framing) using a 'c-shape' pose, palms facing [L:fwd-up-in / R:fwd-up], with hands held at very tight distance.
+ - Segment 2: A dynamic bimanual gesture (boundary framing) using a 'c-shape' pose, palms facing [L:fwd-up-in / R:fwd-up], with hands held at very tight distance.
+
+Overall Summary: The user described the coneparent using both hands, employing strategies like boundary framing.

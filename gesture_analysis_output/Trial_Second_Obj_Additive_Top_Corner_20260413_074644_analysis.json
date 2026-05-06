@@ -1,0 +1,28 @@
+{
+    "file_name": "Trial_Second_Obj_Additive_Top_Corner_20260413_074644.json",
+    "target_object": "unknown",
+    "segments": [
+        {
+            "file_name": "Trial_Second_Obj_Additive_Top_Corner_20260413_074644.json",
+            "target_object": "unknown",
+            "segment_index": 1,
+            "movement_phase": "static_hold",
+            "strategy": "boundary_framing",
+            "time_start_sec": 0.0,
+            "time_end_sec": 4.988,
+            "duration_sec": 4.988,
+            "handedness": "both",
+            "symmetry": "asymmetric",
+            "segment_pose": "c-shape",
+            "left_pose": "c-shape",
+            "right_pose": "neutral",
+            "palm_orientation": "L:fwd-in / R:fwd",
+            "body_scale_label": "hand-width",
+            "two_hand_distance_cm": 16.0,
+            "trajectory": "circular-vertical-plane",
+            "dominant_axis": "vertical",
+            "pattern": "directional",
+            "linearity": 0.175
+        }
+    ]
+}

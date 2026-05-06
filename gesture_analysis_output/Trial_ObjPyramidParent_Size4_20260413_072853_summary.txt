@@ -1,0 +1,10 @@
+Trial Summary: The user described a pyramidparent.
+
+Segment breakdown:
+ - Segment 1: A preparation raise bimanual gesture (N/A) using a 'c-shape' pose, palms facing [L:fwd-out / R:out], with hands held at very wide two hand distance.
+ - Segment 2: A dynamic bimanual gesture (contour tracing) using a 'c-shape' pose, palms facing [L:fwd-up-out / R:up-out], with hands held at very wide two hand distance.
+ - Segment 3: A dynamic bimanual gesture (surface shaping) using a 'claw' pose, palms facing [L:fwd-up-in / R:fwd-up-in], with hands held at medium two hand distance.
+ - Segment 4: A dynamic bimanual gesture (surface shaping) using a 'c-shape' pose, palms facing [L:fwd-up / R:fwd-in], with hands held at very wide two hand distance.
+ - Segment 5: A retraction drop bimanual gesture (N/A) using a 'c-shape' pose, palms facing [L:fwd-up / R:fwd-up-out], with hands held at very wide two hand distance.
+
+Overall Summary: The user described the pyramidparent using both hands, employing strategies like surface shaping, contour tracing.

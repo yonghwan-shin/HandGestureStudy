@@ -1,0 +1,6 @@
+Trial Summary: The user described a sphere.
+
+Segment breakdown:
+ - Segment 1: A dynamic bimanual gesture (surface shaping) using a 'claw' pose, palms facing [L:fwd / R:fwd], with hands held at wide two hand distance.
+
+Overall Summary: The user described the sphere using both hands, employing strategies like surface shaping.

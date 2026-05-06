@@ -1,0 +1,7 @@
+Trial Summary: The user described a cylinderparent.
+
+Segment breakdown:
+ - Segment 1: A preparation raise bimanual gesture (N/A) using a 'c-shape' pose, palms facing [L:in / R:fwd], with hands held at medium two hand distance.
+ - Segment 2: A retraction drop bimanual gesture (N/A) using a 'c-shape' pose, palms facing [L:up-in / R:fwd], with hands held at medium two hand distance.
+
+Overall Summary: The user described the cylinderparent using both hands.

@@ -1,0 +1,50 @@
+{
+    "file_name": "Trial_ObjSphere_Size2_20260413_073607.json",
+    "target_object": "sphere",
+    "segments": [
+        {
+            "file_name": "Trial_ObjSphere_Size2_20260413_073607.json",
+            "target_object": "sphere",
+            "segment_index": 1,
+            "movement_phase": "dynamic",
+            "strategy": "contour_tracing",
+            "time_start_sec": 0.0,
+            "time_end_sec": 0.476,
+            "duration_sec": 0.476,
+            "handedness": "both",
+            "symmetry": "symmetric",
+            "segment_pose": "c-shape",
+            "left_pose": "c-shape",
+            "right_pose": "c-shape",
+            "palm_orientation": "L:fwd-in / R:fwd-out",
+            "body_scale_label": "medium-two-hand",
+            "two_hand_distance_cm": 31.9,
+            "trajectory": "linear-vertical",
+            "dominant_axis": "vertical",
+            "pattern": "directional",
+            "linearity": 0.951
+        },
+        {
+            "file_name": "Trial_ObjSphere_Size2_20260413_073607.json",
+            "target_object": "sphere",
+            "segment_index": 2,
+            "movement_phase": "dynamic",
+            "strategy": "boundary_framing",
+            "time_start_sec": 0.476,
+            "time_end_sec": 1.335,
+            "duration_sec": 0.859,
+            "handedness": "both",
+            "symmetry": "symmetric",
+            "segment_pose": "claw",
+            "left_pose": "claw",
+            "right_pose": "claw",
+            "palm_orientation": "L:fwd-in / R:fwd-out",
+            "body_scale_label": "medium-two-hand",
+            "two_hand_distance_cm": 30.9,
+            "trajectory": "complex",
+            "dominant_axis": "vertical",
+            "pattern": "directional",
+            "linearity": 0.644
+        }
+    ]
+}

@@ -1,0 +1,50 @@
+{
+    "file_name": "Trial_ObjCylinderParent_Size4_20260417_060935.json",
+    "target_object": "cylinderparent",
+    "segments": [
+        {
+            "file_name": "Trial_ObjCylinderParent_Size4_20260417_060935.json",
+            "target_object": "cylinderparent",
+            "segment_index": 1,
+            "movement_phase": "preparation_raise",
+            "strategy": "N/A",
+            "time_start_sec": 0.0,
+            "time_end_sec": 2.198,
+            "duration_sec": 2.198,
+            "handedness": "both",
+            "symmetry": "symmetric",
+            "segment_pose": "c-shape",
+            "left_pose": "c-shape",
+            "right_pose": "c-shape",
+            "palm_orientation": "L:fwd / R:fwd",
+            "body_scale_label": "very-wide-two-hand",
+            "two_hand_distance_cm": 68.6,
+            "trajectory": "circular-vertical-plane",
+            "dominant_axis": "vertical",
+            "pattern": "directional",
+            "linearity": 0.188
+        },
+        {
+            "file_name": "Trial_ObjCylinderParent_Size4_20260417_060935.json",
+            "target_object": "cylinderparent",
+            "segment_index": 2,
+            "movement_phase": "dynamic",
+            "strategy": "surface_shaping",
+            "time_start_sec": 2.198,
+            "time_end_sec": 4.99,
+            "duration_sec": 2.792,
+            "handedness": "both",
+            "symmetry": "asymmetric",
+            "segment_pose": "c-shape",
+            "left_pose": "c-shape",
+            "right_pose": "c-shape",
+            "palm_orientation": "L:fwd-down / R:fwd-up-in",
+            "body_scale_label": "very-wide-two-hand",
+            "two_hand_distance_cm": 91.3,
+            "trajectory": "arc/planar-vertical",
+            "dominant_axis": "vertical",
+            "pattern": "cyclic (4 cycles)",
+            "linearity": 0.262
+        }
+    ]
+}

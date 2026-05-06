@@ -1,0 +1,28 @@
+{
+    "file_name": "Trial_ObjCuboidParent_Size0_20260413_074228.json",
+    "target_object": "cuboidparent",
+    "segments": [
+        {
+            "file_name": "Trial_ObjCuboidParent_Size0_20260413_074228.json",
+            "target_object": "cuboidparent",
+            "segment_index": 1,
+            "movement_phase": "static_hold",
+            "strategy": "boundary_framing",
+            "time_start_sec": 0.0,
+            "time_end_sec": 4.988,
+            "duration_sec": 4.988,
+            "handedness": "left",
+            "symmetry": "N/A",
+            "segment_pose": "claw",
+            "left_pose": "claw",
+            "right_pose": "resting",
+            "palm_orientation": "fwd-in",
+            "body_scale_label": "one-hand / N/A",
+            "two_hand_distance_cm": null,
+            "trajectory": "arc/planar-horizontal",
+            "dominant_axis": "horizontal",
+            "pattern": "directional",
+            "linearity": 0.14
+        }
+    ]
+}

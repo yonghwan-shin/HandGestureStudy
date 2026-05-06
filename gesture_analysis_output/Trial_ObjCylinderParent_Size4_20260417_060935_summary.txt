@@ -1,0 +1,10 @@
+Trial Summary: The user described a cylinderparent.
+
+Segment breakdown:
+ - Segment 1: A dynamic bimanual gesture (surface shaping) using a 'c-shape' pose, palms facing [L:fwd / R:fwd], with hands held at very wide two hand distance.
+ - Segment 2: A dynamic bimanual gesture (surface shaping) using a 'c-shape' pose, palms facing [L:fwd / R:fwd], with hands held at very wide two hand distance.
+ - Segment 3: A dynamic bimanual gesture (surface shaping) using a 'c-shape' pose, palms facing [L:fwd / R:fwd], with hands held at very wide two hand distance.
+ - Segment 4: A dynamic one-handed (right) gesture (surface shaping) using a 'claw' pose, palm facing [fwd-in].
+ - Segment 5: A retraction drop one-handed (right) gesture (N/A) using a 'claw' pose, palm facing [fwd-up-in].
+
+Overall Summary: The user described the cylinderparent using both hands, employing strategies like surface shaping.

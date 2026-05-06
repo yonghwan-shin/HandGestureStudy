@@ -1,0 +1,6 @@
+Trial Summary: The user described a sphere.
+
+Segment breakdown:
+ - Segment 1: A static hold one-handed (right) gesture (boundary framing) using a 'c-shape' pose, palm facing [fwd].
+
+Overall Summary: The user described the sphere using right hand, employing strategies like boundary framing.

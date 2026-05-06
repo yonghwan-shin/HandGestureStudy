@@ -1,0 +1,8 @@
+Trial Summary: The user described a coneparent.
+
+Segment breakdown:
+ - Segment 1: A dynamic bimanual gesture (surface shaping) using a 'c-shape' pose, palms facing [L:fwd-up / R:fwd-up], with hands held at hand width distance.
+ - Segment 2: A dynamic bimanual gesture (surface shaping) using a 'c-shape' pose, palms facing [L:fwd-up / R:fwd-up], with hands held at very tight distance.
+ - Segment 3: A dynamic one-handed (right) gesture (surface shaping) using a 'c-shape' pose, palm facing [fwd-up-in].
+
+Overall Summary: The user described the coneparent using both hands, employing strategies like surface shaping.

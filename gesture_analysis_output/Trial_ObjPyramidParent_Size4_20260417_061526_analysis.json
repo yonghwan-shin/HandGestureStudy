@@ -1,0 +1,50 @@
+{
+    "file_name": "Trial_ObjPyramidParent_Size4_20260417_061526.json",
+    "target_object": "pyramidparent",
+    "segments": [
+        {
+            "file_name": "Trial_ObjPyramidParent_Size4_20260417_061526.json",
+            "target_object": "pyramidparent",
+            "segment_index": 1,
+            "movement_phase": "dynamic",
+            "strategy": "surface_shaping",
+            "time_start_sec": 0.0,
+            "time_end_sec": 2.837,
+            "duration_sec": 2.837,
+            "handedness": "both",
+            "symmetry": "asymmetric",
+            "segment_pose": "c-shape",
+            "left_pose": "c-shape",
+            "right_pose": "c-shape",
+            "palm_orientation": "L:down-in / R:fwd-down-out",
+            "body_scale_label": "wide-two-hand",
+            "two_hand_distance_cm": 45.8,
+            "trajectory": "circular-depth-plane",
+            "dominant_axis": "depth",
+            "pattern": "directional",
+            "linearity": 0.248
+        },
+        {
+            "file_name": "Trial_ObjPyramidParent_Size4_20260417_061526.json",
+            "target_object": "pyramidparent",
+            "segment_index": 2,
+            "movement_phase": "dynamic",
+            "strategy": "surface_shaping",
+            "time_start_sec": 2.837,
+            "time_end_sec": 4.989,
+            "duration_sec": 2.152,
+            "handedness": "both",
+            "symmetry": "symmetric",
+            "segment_pose": "c-shape",
+            "left_pose": "c-shape",
+            "right_pose": "c-shape",
+            "palm_orientation": "L:up-in / R:fwd-up",
+            "body_scale_label": "medium-two-hand",
+            "two_hand_distance_cm": 27.4,
+            "trajectory": "complex",
+            "dominant_axis": "vertical",
+            "pattern": "cyclic (2 cycles)",
+            "linearity": 0.103
+        }
+    ]
+}
